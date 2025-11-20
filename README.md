@@ -2,6 +2,8 @@
 
 A **Context-Aware Policy Advisor** that assists users with life insurance inquiries using a **RAG (Retrieval-Augmented Generation)** pipeline orchestrated by **LangGraph**.
 
+[![Watch the Demo](https://img.youtube.com/vi/pWcEUyfNCmc/0.jpg)](https://www.youtube.com/watch?v=pWcEUyfNCmc)
+
 ## 🚀 Features
 - **Smart Routing**: Intelligently routes queries between general chitchat and policy retrieval.
 - **RAG Pipeline**: Retrieves policy details from local vector database. Knowledgebase of vector databse has been created using data folder's files.
